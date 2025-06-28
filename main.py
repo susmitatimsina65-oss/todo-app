@@ -38,3 +38,9 @@ if __name__ == "__main__":
         done(int(sys.argv[2]))
     else:
         list_todos()
+
+def remove(idx):
+    todos = load()
+    removed = todos.pop(idx-1)
+    save(todos)
+    print(f"Removed: {removed['task']}")
