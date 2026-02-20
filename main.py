@@ -15,7 +15,7 @@ def save(todos):
 
 def add(task):
     todos = load()
-    todos.append({"task": task, "done": False})
+    todos.append({"task": task, "done": False, "created_at": ""})
     save(todos)
     print(f"Added: {task}")
 
